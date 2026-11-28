@@ -72,7 +72,7 @@ Email: ispd2027contest@gmail.com
 | 29 | P2C | Technical University of Munich |
 | 30 | int 0x80 | Independent |
 | 31 | SlackSmith | School of Electrical and Electronic Engineering, Yonsei University |
-| 32 | twofanout | University of Texas at Austin |
+| 32 | fourfanout | University of Texas at Austin |
 | 33 | Iron | Shanghia Jiao Tong University |
 | 34 | Rem | University of Southern California(USC) |
 | 35 | Bibibi | University of Wisconsin-Madison |
