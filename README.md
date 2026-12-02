@@ -89,7 +89,7 @@ Email: ispd2027contest@gmail.com
 | 46 | Hey SIRI | Graduate Institute of Electronics Engineering, National Taiwan University |
 | 47 | CUSZ-Chronos | CUHK（SZ） |
 | 48 | Duo | School of Integrated Circuits, Wuhan University |
-| 49 | What's your EDA | Department of Electrical Engineering, Nation Taiwan University |
+| 49 | What's your EDA | Department of Electrical Engineering, National Taiwan University |
 | 50 | GUGUGAGA | Wuhan University of Technology |
 | 51 | Reading Steiner | National Yang Ming Chiao Tung University |
 | 52 | ILoveLemontea | ShanghaiTech University |
