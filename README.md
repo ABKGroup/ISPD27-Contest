@@ -29,7 +29,7 @@ Email: ispd2027contest@gmail.com
 
 ## Registration 
 
-- Registration form: [link](https://forms.gle/SkVWsWBRaas1TkY79)
+- Registration has closed.
 - Registration window: October 5–December 5, 2026.
 
 ***The team list below was last updated on November 24 at 10:00 AM PT.***
