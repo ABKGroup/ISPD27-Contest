@@ -33,7 +33,8 @@ Registration window: October 5–December 5, 2026.
 
 ***The team list below was updated on December 6. Registration is now closed, and no new registrations will be accepted.***
 
-Please contact us if any of your team information is incorrect.
+We have sent an email to all registered participants. Please contact us if any of your team members did not receive the email or if any of your team information is incorrect.
+
 
 | TeamID | Team Name | Affiliation | Number of Participants |
 |---|---|---|---|
