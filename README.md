@@ -142,7 +142,7 @@ Please contact us if any of your team information is incorrect.
 | 103 | buffering | Independent | 1 |
 | 104 | Kyrie | Cuhk | 3 |
 | 105 | Proven Ground | Proven Ground | 1 |
-| 106 | 凱文天崩開局穿越整頓霸凌者張哲瑋 | National Taiwan University of Science and Technology | 4 |
+| 106 | 凱文天崩開局穿越... | National Taiwan University of Science and Technology | 4 |
 | 107 | Out With Binary | Out With Binary (independent) | 1 |
 | 108 | MoMoKa | Independent | 1 |
 | 109 | EDA is all you need | 上海交通大学 | 4 |
