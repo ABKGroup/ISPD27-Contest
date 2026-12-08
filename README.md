@@ -129,7 +129,7 @@ We have sent an email to all registered participants. Please contact us if any o
 | 89 | Masters of Chatgpt | YUAN ZE University | 6 |
 | 90 | kskbl | Fudan University | 7 |
 | 91 | 441B | Southern University of Science and Technology | 1 |
-| 92 | Manhattan Routers | UC San Diego | 3 |
+| 92* | Manhattan Routers | UC San Diego | 3 |
 | 93 | FlynnCarry | The Chinese University of Hong Kong | 6 |
 | 94 | ESCA | Korea University | 1 |
 | 95 | To be No.1 | East China Normal University, School of Information and Electronic Engineering | 4 |
@@ -210,6 +210,7 @@ We have sent an email to all registered participants. Please contact us if any o
 | 170 | DIPPER | Chung Yuan Christian University| 1 |
 | 171 | DualSize | Independent | 1 |
 | 172 | Light | University of Toronto | 1 |
+| 173 | Thampy | Independent | 1 |
 
 *Please note that these teams are not from the group organizing the contest. 
 
