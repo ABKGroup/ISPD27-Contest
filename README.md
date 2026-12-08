@@ -207,10 +207,11 @@ We have sent an email to all registered participants. Please contact us if any o
 | 167 | cornna | JLU | 1 |
 | 168 | ChipLab | ChipLab (Donmakino LLC) | 1 |
 | 169 | vmv | East China Normal University | 1 |
-| 170 | DIPPER | Chung Yuan Christian University| 1 |
+| 170 | DIPPER | Chung Yuan Christian University, Taiwan / Tacitt, Karma Laboratories, Inc., Baltimore, MD, USA| 1 |
 | 171 | DualSize | Independent | 1 |
 | 172 | Light | University of Toronto | 1 |
 | 173 | Thampy | Independent | 1 |
+| 174 | Silicon Optimizers |  IIT Kharagpur | 2 |
 
 *Please note that these teams are not from the group organizing the contest. 
 
