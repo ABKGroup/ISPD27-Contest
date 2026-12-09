@@ -135,7 +135,7 @@ We have sent an email to all registered participants. Please contact us if any o
 | 95 | To be No.1 | East China Normal University, School of Information and Electronic Engineering | 4 |
 | 96 | ECOS-OPT | Institute of Computing Technology, Chinese Academy of Sciences | 9 |
 | 97 | HUNTER×GPU | National Taiwan University of Science and Technology | 4 |
-| 98 | Jang-Ka-Sull-Yu  Husband | Naitonal Taiwan University of Science and Technology | 4 |
+| 98 | Jang-Ka-Sull-Yu  Husband | National Taiwan University of Science and Technology | 4 |
 | 99 | IDKDIC | Independent | 1 |
 | 100 | PrimeLab | Beihang University | 1 |
 | 101 | zvszju | Zhejiang University | 2 |
@@ -177,7 +177,7 @@ We have sent an email to all registered participants. Please contact us if any o
 | 137 | XDU Timing | Xidian University | 1 |
 | 138 | Lanxingdi | Tunghai University | 1 |
 | 139 | Aeglos | United States Air Force Academy | 2 |
-| 140 | Nailoong | University of the Chinese Academy of Sciences | 2 |
+| 140 | Pupils | University of the Chinese Academy of Sciences | 3 |
 | 141 | CO"FREE" | Southeast University | 5 |
 | 142 | NEU-DAO | Northeastern University, Shenyang, China | 3 |
 | 143 | Xeltraxx | Sofidelity | 1 |
