@@ -22,7 +22,7 @@
 - Alpha Submission Deadline: January 11, 2027 
 - Beta Submission Deadline: February 15, 2027 
 - Final Submission Deadline: March 20, 2027 (Anywhere on earth, and it is a hard deadline)
-- Results Announcement: March 31, 2027 
+- Results Announcement: April 2, 2027 
 
 ## Contact
 Email: ispd2027contest@gmail.com
