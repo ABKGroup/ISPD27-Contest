@@ -17,7 +17,7 @@ Compacted versions, without included sources/build data, are available under `ud
 
 All submissions must be packaged as a single **Singularity / Apptainer `.sif` image** (maximum size: **64 GiB**). Basing your image on `udxs/ispd27:v2` is recommended, though custom Linux base images are permitted.
 
-### Required Entrypoint: `/opt/run.sh`
+### Runtime Requirements
 
 Your container must provide an executable `/opt/run.sh` (`chmod +x /opt/run.sh`) that accepts three directory flags:
 
@@ -28,7 +28,7 @@ Your container must provide an executable `/opt/run.sh` (`chmod +x /opt/run.sh`)
 - `--design <design_dir>`:  Read-only directory containing a single benchmark with a `benchmark.json` manifest file (see `benchmarks/` in this repo for examples of this format). Paths referenced in `benchmark.json` are relative to `<design_dir>`.
 - `--platform <platform_dir>`: Read-only directory containing the ASAP7 PDK platform files and libraries.
 - `--output <output_dir>`: Writable directory where your tool must write **`output.def`** and **`output.v`**.
-- No network access is available during evaluation; all binaries and dependencies must be self-contained inside your `.sif`. There is no separate time allowance for compilation.
+- No Internet access is available during evaluation; all binaries and dependencies must be self-contained inside your `.sif`. There is no separate time allowance for compilation.
 - For GPU submissions, **CUDA 13.1.0 or earlier** is required.
 
 ### Example `/opt/run.sh`
