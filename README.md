@@ -12,7 +12,7 @@
 - [Benchmarks](benchmarks/): All six public benchmarks are available: [AES](benchmarks/aes), [AES-scan](benchmarks/aes/scan), [JPEG](benchmarks/jpeg), [JPEG-scan](benchmarks/jpeg/scan), [CoralNPU](benchmarks/coralnpu), and [NyuziProcessor](benchmarks/nyuzi).
 - [ASAP7 platform](platform/asap7/): Technology platform files and libraries for the ASAP7 PDK.
 - [Evaluation guide](evaluator/README.md): tool requirements, commands, output files, metrics, and validation status.
-- [Docker containers](docker/README.md): Dockerfile and instructions for setting up a consistent evaluation environment.
+- [Docker containers and submission guidance](docker/README.md): Dockerfile and instructions for setting up a consistent evaluation environment.
 
 ## Timeline
 - Registration Open: October 5, 2026
