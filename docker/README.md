@@ -11,7 +11,7 @@ The intention of this container is to provide a consistent interactive environme
 See the [Dockerfile here](./dockerfile). A precompiled image can be retrieved from the Docker Hub [`udxs/ispd27:v2`](https://hub.docker.com/repository/docker/udxs/ispd27/tags/v2/sha256:44e13208c5fd225b5809b01d706e24a001f503387c142299c5426d8e124d6c2b). This image is also compatbile with Apptainer (formerly Singularity) - see below.
 
 
-Compacted versions, without included sources/build data, are available under `udxs/ispd27:v2a`. An Apptainer-specific SIF image is also available under `oras://docker.io/udxs/ispd27:v2ea`.
+Compacted versions, without included sources/build data, are available under `udxs/ispd27:v2e`. An Apptainer-specific SIF image is also available under `oras://docker.io/udxs/ispd27:v2ea`.
 
 ## Submission Format (`.sif`)
 
