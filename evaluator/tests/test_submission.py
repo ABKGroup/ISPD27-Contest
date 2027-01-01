@@ -92,11 +92,13 @@ name = 'submission' if LEGACY else STEM
                 self.assertIn(f'{stem}.def', (out / 'submission_failure.json').read_text())
                 return
             run_submission.main()
+        # The launcher resolves the output directory even when TMPDIR is a symlink.
+        tool = out.resolve() / 'tool'
         self.assertEqual(json.loads((out / 'tool/arguments.json').read_text()),
-                         [str(bench), str(package / 'platform/asap7'), str(out / 'tool'), top])
+                         [str(bench), str(package / 'platform/asap7'), str(tool), top])
         self.assertEqual(evaluation_calls[0][-4:],
-                         ['--def', str(out / 'tool' / f'{stem}.def'),
-                          '--verilog', str(out / 'tool' / f'{stem}.v')])
+                         ['--def', str(tool / f'{stem}.def'),
+                          '--verilog', str(tool / f'{stem}.v')])
         self.assertTrue((out / 'SUBMISSION_COMPLETE').is_file())
         return out
 
